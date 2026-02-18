@@ -18,6 +18,7 @@ This mini project demonstrates basic Python functions using Pandas and NumPy for
 - NumPy  
 
 ## How to Run
+
 ```bash
 pip install pandas numpy
 python mini_project.py
